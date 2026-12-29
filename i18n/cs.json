@@ -1,0 +1,56 @@
+{
+ "tagline": "čerpací stanice a LPG",
+ "singular": "Čerpací stanice",
+ "fields": {
+  "brand": "Značka",
+  "operator": "Provozovatel",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Nafta",
+  "fuel:octane_95": "Benzin 95",
+  "compressed_air": "Vzduch do pneumatik",
+  "toilets": "Toaleta",
+  "opening_hours": "Otevírací doba",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Otevřeno a funguje",
+  "closed": "⛔ Teď zavřeno",
+  "gone": "❓ Zrušeno"
+ },
+ "landing": {
+  "headline": "Kde natankuju?",
+  "lead": "Čerpací stanice v Rumunsku z OpenStreetMap, s filtrem LPG tam, kde je vyznačeno.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Filtr ukazuje jen stanice, u kterých někdo LPG vyznačil; může jich být víc."
+   ],
+   [
+    "🛞",
+    "Vzduch a WC",
+    "Filtry pro huštění pneumatik a toalety, pokud je to vyznačeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Zobrazuje ceny?",
+    "Ne. Podívejte se do oficiálních zdrojů nebo na cenový totem stanice."
+   ],
+   [
+    "Dá se otevírací době věřit?",
+    "Ne nutně. Pochází z OpenStreetMap a může být zastaralá."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Vzduch",
+  "wc": "🚻 Toaleta"
+ }
+}

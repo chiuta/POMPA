@@ -1,0 +1,56 @@
+{
+ "tagline": "benzin istasyonları ve LPG",
+ "singular": "Akaryakıt istasyonu",
+ "fields": {
+  "brand": "Marka",
+  "operator": "İşletmeci",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Motorin",
+  "fuel:octane_95": "Benzin 95",
+  "compressed_air": "Lastik havası",
+  "toilets": "Tuvalet",
+  "opening_hours": "Saatler",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Açık, çalışıyor",
+  "closed": "⛔ Şu an kapalı",
+  "gone": "❓ Artık yok"
+ },
+ "landing": {
+  "headline": "Nereden yakıt alabilirim?",
+  "lead": "OpenStreetMap'ten Romanya'daki akaryakıt istasyonları; etiketlendiği yerlerde LPG filtresiyle.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Filtre yalnızca birinin LPG etiketi eklediği istasyonları gösterir; daha fazlası olabilir."
+   ],
+   [
+    "🛞",
+    "Hava ve tuvalet",
+    "Etiketlendiği yerlerde lastik havası ve tuvalet filtreleri."
+   ]
+  ],
+  "faq": [
+   [
+    "Fiyatları gösterir mi?",
+    "Hayır. Resmî kaynaklara ya da istasyonun fiyat tabelasına bak."
+   ],
+   [
+    "Saatler güvenilir mi?",
+    "Her zaman değil. OpenStreetMap'ten gelir ve eski olabilir."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Hava",
+  "wc": "🚻 Tuvalet"
+ }
+}

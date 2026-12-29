@@ -1,0 +1,56 @@
+{
+ "tagline": "stationes benzinariae et gas liquidum",
+ "singular": "Statio benzinaria",
+ "fields": {
+  "brand": "Nota",
+  "operator": "Curator",
+  "fuel:lpg": "Gas liquidum",
+  "fuel:diesel": "Dieselum",
+  "fuel:octane_95": "Benzinum 95",
+  "compressed_air": "Aer rotis",
+  "toilets": "Latrina",
+  "opening_hours": "Horae",
+  "phone": "Telephonum"
+ },
+ "reports": {
+  "ok": "✅ Aperta et operatur",
+  "closed": "⛔ Nunc clausa",
+  "gone": "❓ Sublata"
+ },
+ "landing": {
+  "headline": "Ubi autocinetum impleam?",
+  "lead": "Stationes benzinariae Romaniae ex OpenStreetMap, cum cribro gas liquidi ubi notatum est.",
+  "cards": [
+   [
+    "🔵",
+    "Gas liquidum",
+    "Cribrum tantum stationes ostendit in quibus aliquis gas liquidum notavit; plures esse possunt."
+   ],
+   [
+    "🛞",
+    "Aer et latrina",
+    "Cribra aeris rotarum et latrinarum, ubi notata."
+   ]
+  ],
+  "faq": [
+   [
+    "Ostenditne pretia?",
+    "Minime. Fontes publicos aut tabulam pretiorum stationis inspice."
+   ],
+   [
+    "Suntne horae certae?",
+    "Non necessario. Ex OpenStreetMap veniunt et obsoletae esse possunt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte"
+ },
+ "filters": {
+  "lpg": "🔵 Gas liquidum",
+  "air": "🛞 Aer",
+  "wc": "🚻 Latrina"
+ }
+}

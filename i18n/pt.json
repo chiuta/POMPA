@@ -1,0 +1,56 @@
+{
+ "tagline": "postos de combustível e GPL",
+ "singular": "Posto de combustível",
+ "fields": {
+  "brand": "Marca",
+  "operator": "Operador",
+  "fuel:lpg": "GPL",
+  "fuel:diesel": "Gasóleo",
+  "fuel:octane_95": "Gasolina 95",
+  "compressed_air": "Ar para pneus",
+  "toilets": "Casa de banho",
+  "opening_hours": "Horário",
+  "phone": "Telefone"
+ },
+ "reports": {
+  "ok": "✅ Aberto e a funcionar",
+  "closed": "⛔ Fechado agora",
+  "gone": "❓ Já não existe"
+ },
+ "landing": {
+  "headline": "Onde posso abastecer?",
+  "lead": "Postos de combustível na Roménia do OpenStreetMap, com filtro de GPL quando marcado.",
+  "cards": [
+   [
+    "🔵",
+    "GPL",
+    "O filtro mostra apenas os postos que alguém marcou com GPL; pode haver mais."
+   ],
+   [
+    "🛞",
+    "Ar e WC",
+    "Filtros para ar para pneus e casas de banho, quando marcados."
+   ]
+  ],
+  "faq": [
+   [
+    "Mostra preços?",
+    "Não. Consulta fontes oficiais ou o painel de preços do posto."
+   ],
+   [
+    "Os horários são fiáveis?",
+    "Não necessariamente. Vêm do OpenStreetMap e podem estar desatualizados."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado"
+ },
+ "filters": {
+  "lpg": "🔵 GPL",
+  "air": "🛞 Ar",
+  "wc": "🚻 WC"
+ }
+}

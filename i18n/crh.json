@@ -1,0 +1,56 @@
+{
+ "tagline": "yaqıt stantsiyaları ve LPG",
+ "singular": "Yaqıt stantsiyası",
+ "fields": {
+  "brand": "Marka",
+  "operator": "İşletici",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Dizel",
+  "fuel:octane_95": "Benzin 95",
+  "compressed_air": "Teker içün ava",
+  "toilets": "Ayaqyolu",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Açıq ve çalışa",
+  "closed": "⛔ Şimdi qapalı",
+  "gone": "❓ Artıq yoq"
+ },
+ "landing": {
+  "headline": "Qayda yaqıt alayım?",
+  "lead": "Romaniyada yaqıt stantsiyaları, OpenStreetMap'ten, belgilengen yerde LPG süzgüçinen.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Süzgüç tek kimdir LPG belgilegen stantsiyalarnı köstere; başqaları da olmaq mümkün."
+   ],
+   [
+    "🛞",
+    "Ava ve ayaqyolu",
+    "Teker avası ve ayaqyolu süzgüçleri, belgilengen yerde."
+   ]
+  ],
+  "faq": [
+   [
+    "Fiyatlarnı kösteremi?",
+    "Yoq. Resmiy menbalarğa yaki stantsiyanıñ fiyat tahtasına baq."
+   ],
+   [
+    "Saatlarğa inanmaq mümkünmi?",
+    "Er vaqıt degil. Olar OpenStreetMap'ten kele ve eskirgen olmaq mümkün."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Ava",
+  "wc": "🚻 Ayaqyolu"
+ }
+}

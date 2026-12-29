@@ -1,0 +1,56 @@
+{
+ "tagline": "stacje paliw i LPG",
+ "singular": "Stacja paliw",
+ "fields": {
+  "brand": "Marka",
+  "operator": "Operator",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Olej napędowy",
+  "fuel:octane_95": "Benzyna 95",
+  "compressed_air": "Powietrze do opon",
+  "toilets": "Toaleta",
+  "opening_hours": "Godziny",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Otwarta i działa",
+  "closed": "⛔ Teraz zamknięta",
+  "gone": "❓ Zniknęła"
+ },
+ "landing": {
+  "headline": "Gdzie zatankować?",
+  "lead": "Stacje paliw w Rumunii z OpenStreetMap, z filtrem LPG tam, gdzie to oznaczono.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Filtr pokazuje tylko stacje, przy których ktoś oznaczył LPG; może być ich więcej."
+   ],
+   [
+    "🛞",
+    "Powietrze i toaleta",
+    "Filtry dla kompresora i toalet, jeśli oznaczono."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy pokazuje ceny?",
+    "Nie. Sprawdź oficjalne źródła lub tablicę cen na stacji."
+   ],
+   [
+    "Czy godziny są wiarygodne?",
+    "Niekoniecznie. Pochodzą z OpenStreetMap i mogą być nieaktualne."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Powietrze",
+  "wc": "🚻 Toaleta"
+ }
+}

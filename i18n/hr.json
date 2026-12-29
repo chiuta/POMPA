@@ -1,0 +1,56 @@
+{
+ "tagline": "benzinske postaje i autoplin",
+ "singular": "Benzinska postaja",
+ "fields": {
+  "brand": "Marka",
+  "operator": "Upravitelj",
+  "fuel:lpg": "Autoplin (LPG)",
+  "fuel:diesel": "Dizel",
+  "fuel:octane_95": "Benzin 95",
+  "compressed_air": "Zrak za gume",
+  "toilets": "WC",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Otvorena i radi",
+  "closed": "⛔ Sada zatvorena",
+  "gone": "❓ Više je nema"
+ },
+ "landing": {
+  "headline": "Gdje mogu natočiti gorivo?",
+  "lead": "Benzinske postaje u Rumunjskoj iz OpenStreetMap, s filtrom za autoplin gdje je označen.",
+  "cards": [
+   [
+    "🔵",
+    "Autoplin",
+    "Filtar prikazuje samo postaje kojima je netko označio autoplin; možda ih ima još."
+   ],
+   [
+    "🛞",
+    "Zrak i WC",
+    "Filtri za zrak za gume i WC, gdje je označeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Prikazuje li cijene?",
+    "Ne. Provjeri službene izvore ili cjenik na postaji."
+   ],
+   [
+    "Je li radno vrijeme pouzdano?",
+    "Ne nužno. Dolazi iz OpenStreetMap i može biti zastarjelo."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično"
+ },
+ "filters": {
+  "lpg": "🔵 Autoplin",
+  "air": "🛞 Zrak",
+  "wc": "🚻 WC"
+ }
+}

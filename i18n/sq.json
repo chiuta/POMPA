@@ -1,0 +1,56 @@
+{
+ "tagline": "pika karburanti dhe GLN",
+ "singular": "Pikë karburanti",
+ "fields": {
+  "brand": "Marka",
+  "operator": "Operatori",
+  "fuel:lpg": "GLN",
+  "fuel:diesel": "Naftë",
+  "fuel:octane_95": "Benzinë 95",
+  "compressed_air": "Ajër për goma",
+  "toilets": "Tualet",
+  "opening_hours": "Orari",
+  "phone": "Telefoni"
+ },
+ "reports": {
+  "ok": "✅ Hapur dhe punon",
+  "closed": "⛔ Mbyllur tani",
+  "gone": "❓ S'ekziston më"
+ },
+ "landing": {
+  "headline": "Ku mund të furnizohem?",
+  "lead": "Pikat e karburantit në Rumani nga OpenStreetMap, me filtër për GLN aty ku është shënuar.",
+  "cards": [
+   [
+    "🔵",
+    "GLN",
+    "Filtri tregon vetëm pikat ku dikush ka shënuar GLN; mund të ketë edhe të tjera."
+   ],
+   [
+    "🛞",
+    "Ajër dhe tualet",
+    "Filtra për ajër gomash dhe tualete, aty ku janë shënuar."
+   ]
+  ],
+  "faq": [
+   [
+    "A tregon çmimet?",
+    "Jo. Shiko burimet zyrtare ose tabelën e çmimeve të pikës."
+   ],
+   [
+    "A janë oraret të sakta?",
+    "Jo domosdoshmërisht. Vijnë nga OpenStreetMap dhe mund të jenë të vjetruara."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar"
+ },
+ "filters": {
+  "lpg": "🔵 GLN",
+  "air": "🛞 Ajër",
+  "wc": "🚻 Tualet"
+ }
+}

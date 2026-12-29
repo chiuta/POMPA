@@ -1,0 +1,56 @@
+{
+ "tagline": "benzinaqe stàcie thaj LPG",
+ "singular": "Benzinaqi stàcia",
+ "fields": {
+  "brand": "Màrka",
+  "operator": "Operatori",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Benzìna 95",
+  "compressed_air": "Balval vaś rotă",
+  "toilets": "Toaleta",
+  "opening_hours": "Programo",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Phuterdi thaj kerel buti",
+  "closed": "⛔ Phandli akana",
+  "gone": "❓ Maj naj"
+ },
+ "landing": {
+  "headline": "Kaj śaj pherav benzìna?",
+  "lead": "Benzinaqe stàcie ande Rumùnia andar OpenStreetMap, LPG filtroça kaj si markome.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "O filtro sikavel numa e stàcie kaj varekon markosardăs LPG; śaj si maj but."
+   ],
+   [
+    "🛞",
+    "Balval thaj toaleta",
+    "Filtrur vaś balval e rotenqe thaj toaletur, kaj si markome."
+   ]
+  ],
+  "faq": [
+   [
+    "Sikavel e molă?",
+    "Na. Dikh e oficiàlne źrolur vaj i tàbla e stàciaqi."
+   ],
+   [
+    "Śaj paćas o programo?",
+    "Na sagda. Avel andar OpenStreetMap thaj śaj te avel purano."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Balval",
+  "wc": "🚻 Toaleta"
+ }
+}

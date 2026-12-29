@@ -1,0 +1,56 @@
+{
+ "tagline": "benzinejoj kaj LPG",
+ "singular": "Benzinejo",
+ "fields": {
+  "brand": "Marko",
+  "operator": "Funkciiganto",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Dizelo",
+  "fuel:octane_95": "Benzino 95",
+  "compressed_air": "Aero por pneŭoj",
+  "toilets": "Necesejo",
+  "opening_hours": "Horaro",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Malfermita kaj funkcia",
+  "closed": "⛔ Nun fermita",
+  "gone": "❓ Malaperis"
+ },
+ "landing": {
+  "headline": "Kie mi povas benzinumi?",
+  "lead": "Benzinejoj en Rumanio el OpenStreetMap, kun filtrilo por LPG kie markite.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "La filtrilo montras nur staciojn, kiujn iu markis kun LPG; povas esti pliaj."
+   ],
+   [
+    "🛞",
+    "Aero kaj necesejo",
+    "Filtriloj por pneŭaero kaj necesejoj, kie markite."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu ĝi montras prezojn?",
+    "Ne. Kontrolu oficialajn fontojn aŭ la preztabulon de la stacio."
+   ],
+   [
+    "Ĉu la horaroj estas fidindaj?",
+    "Ne nepre. Ili venas el OpenStreetMap kaj povas esti malaktualaj."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Aero",
+  "wc": "🚻 Necesejo"
+ }
+}

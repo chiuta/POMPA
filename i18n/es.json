@@ -1,0 +1,56 @@
+{
+ "tagline": "gasolineras y GLP",
+ "singular": "Gasolinera",
+ "fields": {
+  "brand": "Marca",
+  "operator": "Gestor",
+  "fuel:lpg": "GLP",
+  "fuel:diesel": "Diésel",
+  "fuel:octane_95": "Gasolina 95",
+  "compressed_air": "Aire para ruedas",
+  "toilets": "Aseo",
+  "opening_hours": "Horario",
+  "phone": "Teléfono"
+ },
+ "reports": {
+  "ok": "✅ Abierta y funciona",
+  "closed": "⛔ Cerrada ahora",
+  "gone": "❓ Ya no está"
+ },
+ "landing": {
+  "headline": "¿Dónde puedo repostar?",
+  "lead": "Gasolineras de Rumanía según OpenStreetMap, con filtro de GLP cuando está indicado.",
+  "cards": [
+   [
+    "🔵",
+    "GLP",
+    "El filtro muestra solo las gasolineras que alguien marcó con GLP; puede haber más."
+   ],
+   [
+    "🛞",
+    "Aire y aseo",
+    "Filtros para aire de ruedas y aseos, cuando están indicados."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Muestra precios?",
+    "No. Consulta las fuentes oficiales o el panel de precios de la gasolinera."
+   ],
+   [
+    "¿Son fiables los horarios?",
+    "No necesariamente. Vienen de OpenStreetMap y pueden estar desfasados."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado"
+ },
+ "filters": {
+  "lpg": "🔵 GLP",
+  "air": "🛞 Aire",
+  "wc": "🚻 Aseo"
+ }
+}

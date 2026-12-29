@@ -1,0 +1,56 @@
+{
+ "tagline": "distributori di carburante e GPL",
+ "singular": "Distributore",
+ "fields": {
+  "brand": "Marchio",
+  "operator": "Gestore",
+  "fuel:lpg": "GPL",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Benzina 95",
+  "compressed_air": "Aria per gomme",
+  "toilets": "Bagno",
+  "opening_hours": "Orari",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Aperto e attivo",
+  "closed": "⛔ Chiuso ora",
+  "gone": "❓ Sparito"
+ },
+ "landing": {
+  "headline": "Dove posso fare rifornimento?",
+  "lead": "I distributori di carburante della Romania da OpenStreetMap, con un filtro GPL dove indicato.",
+  "cards": [
+   [
+    "🔵",
+    "GPL",
+    "Il filtro mostra solo i distributori a cui qualcuno ha assegnato il GPL; possono essercene altri."
+   ],
+   [
+    "🛞",
+    "Aria e bagno",
+    "Filtri per aria gomme e bagno, dove indicati."
+   ]
+  ],
+  "faq": [
+   [
+    "Mostra i prezzi?",
+    "No. Controlla le fonti ufficiali o il cartello dei prezzi del distributore."
+   ],
+   [
+    "Gli orari sono affidabili?",
+    "Non per forza. Vengono da OpenStreetMap e possono essere superati."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale"
+ },
+ "filters": {
+  "lpg": "🔵 GPL",
+  "air": "🛞 Aria",
+  "wc": "🚻 Bagno"
+ }
+}
