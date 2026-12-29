@@ -1,0 +1,310 @@
+{
+  "id": "pompa",
+  "name": "POMPA",
+  "tagline": "benzinării și GPL",
+  "singular": "Benzinărie",
+  "icon": "⛽",
+  "color": "#bf360c",
+  "data": "https://chiuta.ro/vatra-date/pompa/",
+  "tag": "vatra-pompa",
+  "version": "0.6.0",
+  "fields": {
+    "brand": "Marcă",
+    "operator": "Operator",
+    "fuel:lpg": "GPL",
+    "fuel:diesel": "Motorină",
+    "fuel:octane_95": "Benzină 95",
+    "compressed_air": "Aer pentru roți",
+    "toilets": "Toaletă",
+    "opening_hours": "Program",
+    "phone": "Telefon"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial"
+  },
+  "reports": {
+    "ok": "✅ Funcționează",
+    "closed": "⛔ Închisă acum",
+    "gone": "❓ Nu mai există"
+  },
+  "bad": [
+    "closed",
+    "gone"
+  ],
+  "filters": [
+    {
+      "id": "lpg",
+      "tag": "fuel:lpg",
+      "value": "yes",
+      "label": "🔵 GPL"
+    },
+    {
+      "id": "air",
+      "tag": "compressed_air",
+      "value": "yes",
+      "label": "🛞 Aer"
+    },
+    {
+      "id": "wc",
+      "tag": "toilets",
+      "value": "yes",
+      "label": "🚻 Toaletă"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "filling stations and LPG",
+      "singular": "Filling station",
+      "fields": {
+        "brand": "Brand",
+        "operator": "Operator",
+        "fuel:lpg": "LPG",
+        "fuel:diesel": "Diesel",
+        "fuel:octane_95": "Petrol 95",
+        "compressed_air": "Tyre air",
+        "toilets": "Toilet",
+        "opening_hours": "Hours",
+        "phone": "Phone"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited"
+      },
+      "reports": {
+        "ok": "✅ Open and working",
+        "closed": "⛔ Closed now",
+        "gone": "❓ Gone"
+      },
+      "filters": {
+        "lpg": "🔵 LPG",
+        "air": "🛞 Air",
+        "wc": "🚻 Toilet"
+      }
+    },
+    "hu": {
+      "tagline": "benzinkutak és LPG",
+      "singular": "Benzinkút",
+      "fields": {
+        "brand": "Márka",
+        "operator": "Üzemeltető",
+        "fuel:lpg": "LPG",
+        "fuel:diesel": "Gázolaj",
+        "fuel:octane_95": "95-ös benzin",
+        "compressed_air": "Levegő a gumikhoz",
+        "toilets": "Mosdó",
+        "opening_hours": "Nyitvatartás",
+        "phone": "Telefon"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben"
+      },
+      "reports": {
+        "ok": "✅ Működik",
+        "closed": "⛔ Most zárva",
+        "gone": "❓ Megszűnt"
+      },
+      "filters": {
+        "lpg": "🔵 LPG",
+        "air": "🛞 Levegő",
+        "wc": "🚻 Mosdó"
+      }
+    },
+    "de": {
+      "tagline": "Tankstellen und Autogas",
+      "singular": "Tankstelle",
+      "fields": {
+        "brand": "Marke",
+        "operator": "Betreiber",
+        "fuel:lpg": "Autogas (LPG)",
+        "fuel:diesel": "Diesel",
+        "fuel:octane_95": "Benzin 95",
+        "compressed_air": "Reifenluft",
+        "toilets": "WC",
+        "opening_hours": "Öffnungszeiten",
+        "phone": "Telefon"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt"
+      },
+      "reports": {
+        "ok": "✅ In Betrieb",
+        "closed": "⛔ Gerade geschlossen",
+        "gone": "❓ Nicht mehr da"
+      },
+      "filters": {
+        "lpg": "🔵 Autogas",
+        "air": "🛞 Luft",
+        "wc": "🚻 WC"
+      }
+    },
+    "fr": {
+      "tagline": "stations-service et GPL",
+      "singular": "Station-service",
+      "fields": {
+        "brand": "Marque",
+        "operator": "Exploitant",
+        "fuel:lpg": "GPL",
+        "fuel:diesel": "Gazole",
+        "fuel:octane_95": "Essence 95",
+        "compressed_air": "Air pour pneus",
+        "toilets": "Toilettes",
+        "opening_hours": "Horaires",
+        "phone": "Téléphone"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel"
+      },
+      "reports": {
+        "ok": "✅ En service",
+        "closed": "⛔ Fermée",
+        "gone": "❓ N’existe plus"
+      },
+      "filters": {
+        "lpg": "🔵 GPL",
+        "air": "🛞 Air",
+        "wc": "🚻 Toilettes"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde alimentez?",
+      "lead": "Benzinării din România din OpenStreetMap, cu filtru pentru GPL acolo unde e marcat.",
+      "cards": [
+        [
+          "🔵",
+          "GPL",
+          "Filtrul arată doar stațiile la care cineva a marcat GPL; pot exista și altele."
+        ],
+        [
+          "🛞",
+          "Aer și toaletă",
+          "Filtre pentru compresor și toaletă, unde sunt marcate."
+        ]
+      ],
+      "faq": [
+        [
+          "Arată prețurile?",
+          "Nu. Pentru prețuri, consultă sursele oficiale sau afișajul stației."
+        ],
+        [
+          "Programul e sigur?",
+          "Nu neapărat. Vine din OpenStreetMap și poate fi vechi."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where can I refuel?",
+      "lead": "Filling stations in Romania from OpenStreetMap, with an LPG filter where tagged.",
+      "cards": [
+        [
+          "🔵",
+          "LPG",
+          "The filter shows only stations someone tagged with LPG; there may be more."
+        ],
+        [
+          "🛞",
+          "Air and toilet",
+          "Filters for tyre air and toilets, where tagged."
+        ]
+      ],
+      "faq": [
+        [
+          "Does it show prices?",
+          "No. Check official sources or the station’s price board."
+        ],
+        [
+          "Are the hours reliable?",
+          "Not necessarily. They come from OpenStreetMap and may be out of date."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol tankoljak?",
+      "lead": "Romániai benzinkutak az OpenStreetMapből, LPG-szűrővel, ahol ez jelölve van.",
+      "cards": [
+        [
+          "🔵",
+          "LPG",
+          "A szűrő csak a jelölt LPG-kutakat mutatja; lehet több is."
+        ],
+        [
+          "🛞",
+          "Levegő és mosdó",
+          "Szűrő kompresszorra és mosdóra, ahol jelölték."
+        ]
+      ],
+      "faq": [
+        [
+          "Mutat árakat?",
+          "Nem. Nézd a hivatalos forrásokat vagy a kút ártábláját."
+        ],
+        [
+          "Megbízható a nyitvatartás?",
+          "Nem feltétlenül. Az OpenStreetMapből származik, lehet elavult."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo kann ich tanken?",
+      "lead": "Tankstellen in Rumänien aus OpenStreetMap, mit Autogas-Filter, soweit erfasst.",
+      "cards": [
+        [
+          "🔵",
+          "Autogas",
+          "Der Filter zeigt nur als LPG erfasste Tankstellen; es kann mehr geben."
+        ],
+        [
+          "🛞",
+          "Luft und WC",
+          "Filter für Reifenluft und Toilette, soweit erfasst."
+        ]
+      ],
+      "faq": [
+        [
+          "Gibt es Preise?",
+          "Nein. Offizielle Quellen oder die Preistafel prüfen."
+        ],
+        [
+          "Stimmen die Öffnungszeiten?",
+          "Nicht unbedingt. Sie stammen aus OpenStreetMap und können veraltet sein."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où faire le plein ?",
+      "lead": "Stations-service de Roumanie d’après OpenStreetMap, avec un filtre GPL quand c’est indiqué.",
+      "cards": [
+        [
+          "🔵",
+          "GPL",
+          "Le filtre ne montre que les stations marquées GPL ; il peut y en avoir d’autres."
+        ],
+        [
+          "🛞",
+          "Air et toilettes",
+          "Filtres pour le gonflage et les toilettes, quand c’est indiqué."
+        ]
+      ],
+      "faq": [
+        [
+          "Les prix sont-ils affichés ?",
+          "Non. Consultez les sources officielles ou l’affichage de la station."
+        ],
+        [
+          "Les horaires sont-ils fiables ?",
+          "Pas forcément. Ils viennent d’OpenStreetMap et peuvent dater."
+        ]
+      ]
+    }
+  }
+}
