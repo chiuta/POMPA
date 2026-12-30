@@ -1,0 +1,56 @@
+{
+ "tagline": "bensinstasjoner og LPG",
+ "singular": "Bensinstasjon",
+ "fields": {
+  "brand": "Merke",
+  "operator": "Operatør",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Bensin 95",
+  "compressed_air": "Luft til dekkene",
+  "toilets": "Toalett",
+  "opening_hours": "Åpningstider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Åpen og i drift",
+  "closed": "⛔ Stengt nå",
+  "gone": "❓ Borte"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg fylle drivstoff?",
+  "lead": "Bensinstasjoner i Romania fra OpenStreetMap, med LPG-filter der det er merket.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Filteret viser bare stasjoner som noen har merket med LPG; det kan finnes flere."
+   ],
+   [
+    "🛞",
+    "Luft og toalett",
+    "Filtre for dekkluft og toaletter, der det er merket."
+   ]
+  ],
+  "faq": [
+   [
+    "Viser den priser?",
+    "Nei. Sjekk offisielle kilder eller stasjonens pristavle."
+   ],
+   [
+    "Kan man stole på åpningstidene?",
+    "Ikke nødvendigvis. De kommer fra OpenStreetMap og kan være utdaterte."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Luft",
+  "wc": "🚻 Toalett"
+ }
+}

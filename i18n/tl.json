@@ -1,0 +1,56 @@
+{
+ "tagline": "mga gasolinahan at LPG",
+ "singular": "Gasolinahan",
+ "fields": {
+  "brand": "Brand",
+  "operator": "Operator",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Gasolinang 95",
+  "compressed_air": "Hangin sa gulong",
+  "toilets": "Palikuran",
+  "opening_hours": "Oras",
+  "phone": "Telepono"
+ },
+ "reports": {
+  "ok": "✅ Bukas at gumagana",
+  "closed": "⛔ Sarado ngayon",
+  "gone": "❓ Wala na"
+ },
+ "landing": {
+  "headline": "Saan ako makakapagpakarga?",
+  "lead": "Mga gasolinahan sa Romania mula sa OpenStreetMap, may filter ng LPG kung naka-tag.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Mga istasyong may nag-tag ng LPG lang ang ipinapakita ng filter; maaaring may iba pa."
+   ],
+   [
+    "🛞",
+    "Hangin at palikuran",
+    "Mga filter para sa hangin sa gulong at palikuran, kung naka-tag."
+   ]
+  ],
+  "faq": [
+   [
+    "Nagpapakita ba ito ng presyo?",
+    "Hindi. Tingnan ang mga opisyal na pinagmulan o ang price board ng istasyon."
+   ],
+   [
+    "Maaasahan ba ang mga oras?",
+    "Hindi naman tiyak. Galing ang mga ito sa OpenStreetMap at maaaring luma na."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Hangin",
+  "wc": "🚻 Palikuran"
+ }
+}
