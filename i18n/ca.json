@@ -1,0 +1,56 @@
+{
+ "tagline": "benzineres i GLP",
+ "singular": "Benzinera",
+ "fields": {
+  "brand": "Marca",
+  "operator": "Operador",
+  "fuel:lpg": "GLP",
+  "fuel:diesel": "Gasoil",
+  "fuel:octane_95": "Benzina 95",
+  "compressed_air": "Aire per als pneumàtics",
+  "toilets": "Lavabo",
+  "opening_hours": "Horari",
+  "phone": "Telèfon"
+ },
+ "reports": {
+  "ok": "✅ Oberta i funciona",
+  "closed": "⛔ Tancada ara",
+  "gone": "❓ Desaparegut"
+ },
+ "landing": {
+  "headline": "On posar benzina?",
+  "lead": "Benzineres de Romania des d'OpenStreetMap, amb filtre de GLP on estigui marcat.",
+  "cards": [
+   [
+    "🔵",
+    "GLP",
+    "El filtre només mostra les estacions marcades amb GLP; n'hi pot haver més."
+   ],
+   [
+    "🛞",
+    "Aire i lavabo",
+    "Filtres d'aire per a pneumàtics i lavabo, on estigui marcat."
+   ]
+  ],
+  "faq": [
+   [
+    "Es mostren els preus?",
+    "No. Consulteu les fonts oficials o el panell de l'estació."
+   ],
+   [
+    "L'horari és fiable?",
+    "No necessàriament. Ve d'OpenStreetMap i pot estar desactualitzat."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat"
+ },
+ "filters": {
+  "lpg": "🔵 GLP",
+  "air": "🛞 Aire",
+  "wc": "🚻 Lavabo"
+ }
+}
