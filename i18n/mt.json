@@ -1,0 +1,56 @@
+{
+ "tagline": "pompi tal-petrol u gass",
+ "singular": "Pompa tal-petrol",
+ "fields": {
+  "brand": "Marka",
+  "operator": "Operatur",
+  "fuel:lpg": "Gass LPG",
+  "fuel:diesel": "Diżil",
+  "fuel:octane_95": "Petrol 95",
+  "compressed_air": "Arja għat-tajers",
+  "toilets": "Tojlit",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Miftuħ u jaħdem",
+  "closed": "⛔ Magħluq issa",
+  "gone": "❓ M’għadux hemm"
+ },
+ "landing": {
+  "headline": "Fejn nista’ nimla?",
+  "lead": "Pompi tal-petrol fir-Rumanija minn OpenStreetMap, b’filtru għal LPG fejn immarkat.",
+  "cards": [
+   [
+    "🔵",
+    "Gass LPG",
+    "Il-filtru juri biss pompi li xi ħadd immarka b’LPG; jista’ jkun hemm aktar."
+   ],
+   [
+    "🛞",
+    "Arja u tojlit",
+    "Filtri għall-arja tat-tajers u t-tojlits, fejn immarkati."
+   ]
+  ],
+  "faq": [
+   [
+    "Turi prezzijiet?",
+    "Le. Iċċekkja sorsi uffiċjali jew it-tabella tal-prezzijiet tal-pompa."
+   ],
+   [
+    "Il-ħinijiet affidabbli?",
+    "Mhux bilfors. Jiġu minn OpenStreetMap u jistgħu jkunu skaduti."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Arja",
+  "wc": "🚻 Tojlit"
+ }
+}

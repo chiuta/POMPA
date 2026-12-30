@@ -1,0 +1,56 @@
+{
+ "tagline": "stáisiúin pheitril agus gás",
+ "singular": "Stáisiún peitril",
+ "fields": {
+  "brand": "Branda",
+  "operator": "Oibreoir",
+  "fuel:lpg": "Gás LPG",
+  "fuel:diesel": "Díosal",
+  "fuel:octane_95": "Peitreal 95",
+  "compressed_air": "Aer do bhoinn",
+  "toilets": "Leithreas",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón"
+ },
+ "reports": {
+  "ok": "✅ Ar oscailt agus ag obair",
+  "closed": "⛔ Dúnta anois",
+  "gone": "❓ Imithe"
+ },
+ "landing": {
+  "headline": "Cá bhféadfaidh mé breosla a fháil?",
+  "lead": "Stáisiúin pheitril sa Rómáin ó OpenStreetMap, le scagaire LPG áit a bhfuil sé marcáilte.",
+  "cards": [
+   [
+    "🔵",
+    "Gás LPG",
+    "Ní thaispeánann an scagaire ach stáisiúin ar chuir duine éigin LPG leo; d’fhéadfadh tuilleadh a bheith ann."
+   ],
+   [
+    "🛞",
+    "Aer agus leithreas",
+    "Scagairí d’aer boinn agus leithris, áit a bhfuil siad marcáilte."
+   ]
+  ],
+  "faq": [
+   [
+    "An dtaispeánann sí praghsanna?",
+    "Ní thaispeánann. Seiceáil foinsí oifigiúla nó clár praghsanna an stáisiúin."
+   ],
+   [
+    "An bhfuil na huaireanta iontaofa?",
+    "Ní gá. Is ó OpenStreetMap iad agus d’fhéadfadh siad a bheith as dáta."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Aer",
+  "wc": "🚻 Leithreas"
+ }
+}

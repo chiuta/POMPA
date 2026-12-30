@@ -1,0 +1,56 @@
+{
+ "tagline": "huoltoasemat ja autokaasu",
+ "singular": "Huoltoasema",
+ "fields": {
+  "brand": "Merkki",
+  "operator": "Ylläpitäjä",
+  "fuel:lpg": "Autokaasu",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Bensiini 95",
+  "compressed_air": "Rengasilma",
+  "toilets": "WC",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin"
+ },
+ "reports": {
+  "ok": "✅ Auki ja toimii",
+  "closed": "⛔ Nyt kiinni",
+  "gone": "❓ Kadonnut"
+ },
+ "landing": {
+  "headline": "Missä voin tankata?",
+  "lead": "Romanian huoltoasemat OpenStreetMapista, autokaasusuodatin, jos merkitty.",
+  "cards": [
+   [
+    "🔵",
+    "Autokaasu",
+    "Suodatin näyttää vain asemat, joille joku on merkinnyt autokaasun; niitä voi olla enemmän."
+   ],
+   [
+    "🛞",
+    "Ilma ja WC",
+    "Suodattimet rengasilmalle ja WC:ille, jos merkitty."
+   ]
+  ],
+  "faq": [
+   [
+    "Näyttääkö hintoja?",
+    "Ei. Katso viralliset lähteet tai aseman hintataulu."
+   ],
+   [
+    "Ovatko aukioloajat luotettavia?",
+    "Ei välttämättä. Ne tulevat OpenStreetMapista ja voivat olla vanhentuneita."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu"
+ },
+ "filters": {
+  "lpg": "🔵 Autokaasu",
+  "air": "🛞 Ilma",
+  "wc": "🚻 WC"
+ }
+}

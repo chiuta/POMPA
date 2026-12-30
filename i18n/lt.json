@@ -1,0 +1,56 @@
+{
+ "tagline": "degalinės ir autodujos",
+ "singular": "Degalinė",
+ "fields": {
+  "brand": "Prekės ženklas",
+  "operator": "Operatorius",
+  "fuel:lpg": "Autodujos",
+  "fuel:diesel": "Dyzelinas",
+  "fuel:octane_95": "Benzinas 95",
+  "compressed_air": "Oras padangoms",
+  "toilets": "Tualetas",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas"
+ },
+ "reports": {
+  "ok": "✅ Atidaryta ir veikia",
+  "closed": "⛔ Dabar uždaryta",
+  "gone": "❓ Dingusi"
+ },
+ "landing": {
+  "headline": "Kur įsipilti degalų?",
+  "lead": "Degalinės Rumunijoje iš OpenStreetMap su autodujų filtru, kur pažymėta.",
+  "cards": [
+   [
+    "🔵",
+    "Autodujos",
+    "Filtras rodo tik tas degalines, kurioms kas nors pažymėjo autodujas; jų gali būti daugiau."
+   ],
+   [
+    "🛞",
+    "Oras ir tualetas",
+    "Padangų oro ir tualetų filtrai, kur pažymėta."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar rodomos kainos?",
+    "Ne. Žiūrėkite oficialiuose šaltiniuose ar degalinės kainų švieslentėje."
+   ],
+   [
+    "Ar darbo laikas patikimas?",
+    "Nebūtinai. Jos iš OpenStreetMap ir gali būti pasenusios."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota"
+ },
+ "filters": {
+  "lpg": "🔵 Autodujos",
+  "air": "🛞 Oras",
+  "wc": "🚻 Tualetas"
+ }
+}

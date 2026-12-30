@@ -1,0 +1,56 @@
+{
+ "tagline": "bencinski servisi in avtoplin",
+ "singular": "Bencinski servis",
+ "fields": {
+  "brand": "Znamka",
+  "operator": "Upravljavec",
+  "fuel:lpg": "Avtoplin",
+  "fuel:diesel": "Dizel",
+  "fuel:octane_95": "Bencin 95",
+  "compressed_air": "Zrak za pnevmatike",
+  "toilets": "Stranišče",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Odprto in deluje",
+  "closed": "⛔ Zdaj zaprto",
+  "gone": "❓ Ni več"
+ },
+ "landing": {
+  "headline": "Kje lahko natočim?",
+  "lead": "Bencinski servisi v Romuniji iz OpenStreetMap s filtrom za avtoplin, kjer je označeno.",
+  "cards": [
+   [
+    "🔵",
+    "Avtoplin",
+    "Filter kaže le servise, ki jim je nekdo pripisal avtoplin; morda jih je več."
+   ],
+   [
+    "🛞",
+    "Zrak in stranišče",
+    "Filtra za zrak in stranišča, kjer je označeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Kaže cene?",
+    "Ne. Preverite uradne vire ali cenovno tablo servisa."
+   ],
+   [
+    "Je delovni čas zanesljiv?",
+    "Ne nujno. Izhajajo iz OpenStreetMap in so lahko zastareli."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno"
+ },
+ "filters": {
+  "lpg": "🔵 Avtoplin",
+  "air": "🛞 Zrak",
+  "wc": "🚻 Stranišče"
+ }
+}

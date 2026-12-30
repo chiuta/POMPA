@@ -1,0 +1,56 @@
+{
+ "tagline": "tankstationer og autogas",
+ "singular": "Tankstation",
+ "fields": {
+  "brand": "Mærke",
+  "operator": "Operatør",
+  "fuel:lpg": "Autogas",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Benzin 95",
+  "compressed_air": "Luft til dæk",
+  "toilets": "Toilet",
+  "opening_hours": "Åbningstider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Åben og virker",
+  "closed": "⛔ Lukket nu",
+  "gone": "❓ Væk"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg tanke?",
+  "lead": "Tankstationer i Rumænien fra OpenStreetMap med filter for autogas, hvor det er registreret.",
+  "cards": [
+   [
+    "🔵",
+    "Autogas",
+    "Filtret viser kun stationer, som nogen har markeret med autogas; der kan være flere."
+   ],
+   [
+    "🛞",
+    "Luft og toilet",
+    "Filtre for dækluft og toiletter, hvor det er registreret."
+   ]
+  ],
+  "faq": [
+   [
+    "Vises priser?",
+    "Nej. Se officielle kilder eller stationens prisskilt."
+   ],
+   [
+    "Er åbningstiderne pålidelige?",
+    "Ikke nødvendigvis. De kommer fra OpenStreetMap og kan være forældede."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset"
+ },
+ "filters": {
+  "lpg": "🔵 Autogas",
+  "air": "🛞 Luft",
+  "wc": "🚻 Toilet"
+ }
+}

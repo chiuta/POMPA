@@ -1,0 +1,56 @@
+{
+ "tagline": "tanklad ja autogaas",
+ "singular": "Tankla",
+ "fields": {
+  "brand": "Kaubamärk",
+  "operator": "Haldaja",
+  "fuel:lpg": "Autogaas",
+  "fuel:diesel": "Diisel",
+  "fuel:octane_95": "Bensiin 95",
+  "compressed_air": "Rehviõhk",
+  "toilets": "Tualett",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Avatud ja töötab",
+  "closed": "⛔ Praegu suletud",
+  "gone": "❓ Kadunud"
+ },
+ "landing": {
+  "headline": "Kus saab tankida?",
+  "lead": "Rumeenia tanklad OpenStreetMapist, autogaasi filtriga, kui märgitud.",
+  "cards": [
+   [
+    "🔵",
+    "Autogaas",
+    "Filter näitab ainult tanklaid, mille keegi on autogaasiga märkinud; neid võib olla rohkem."
+   ],
+   [
+    "🛞",
+    "Õhk ja tualett",
+    "Filtrid rehviõhu ja tualettide jaoks, kui märgitud."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas näitab hindu?",
+    "Ei. Vaata ametlikke allikaid või tankla hinnatahvlit."
+   ],
+   [
+    "Kas lahtiolekuajad on usaldusväärsed?",
+    "Mitte tingimata. Need pärinevad OpenStreetMapist ja võivad olla aegunud."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud"
+ },
+ "filters": {
+  "lpg": "🔵 Autogaas",
+  "air": "🛞 Õhk",
+  "wc": "🚻 Tualett"
+ }
+}

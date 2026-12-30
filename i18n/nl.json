@@ -1,0 +1,56 @@
+{
+ "tagline": "tankstations en lpg",
+ "singular": "Tankstation",
+ "fields": {
+  "brand": "Merk",
+  "operator": "Exploitant",
+  "fuel:lpg": "Lpg",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Benzine 95",
+  "compressed_air": "Bandenlucht",
+  "toilets": "Toilet",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Open en werkt",
+  "closed": "⛔ Nu gesloten",
+  "gone": "❓ Verdwenen"
+ },
+ "landing": {
+  "headline": "Waar kan ik tanken?",
+  "lead": "Tankstations in Roemenië uit OpenStreetMap, met een lpg-filter waar vastgelegd.",
+  "cards": [
+   [
+    "🔵",
+    "Lpg",
+    "Het filter toont alleen stations die iemand met lpg heeft gemarkeerd; er kunnen er meer zijn."
+   ],
+   [
+    "🛞",
+    "Lucht en toilet",
+    "Filters voor bandenlucht en toiletten, waar vastgelegd."
+   ]
+  ],
+  "faq": [
+   [
+    "Toont de app prijzen?",
+    "Nee. Kijk bij officiële bronnen of op het prijsbord van het station."
+   ],
+   [
+    "Kloppen de openingstijden?",
+    "Niet per se. Ze komen uit OpenStreetMap en kunnen verouderd zijn."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt"
+ },
+ "filters": {
+  "lpg": "🔵 Lpg",
+  "air": "🛞 Lucht",
+  "wc": "🚻 Toilet"
+ }
+}

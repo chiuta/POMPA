@@ -1,0 +1,56 @@
+{
+ "tagline": "bensinstationer och gasol",
+ "singular": "Bensinstation",
+ "fields": {
+  "brand": "Varumärke",
+  "operator": "Operatör",
+  "fuel:lpg": "Gasol (LPG)",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Bensin 95",
+  "compressed_air": "Luft till däcken",
+  "toilets": "Toalett",
+  "opening_hours": "Öppettider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Öppen och fungerar",
+  "closed": "⛔ Stängt nu",
+  "gone": "❓ Borta"
+ },
+ "landing": {
+  "headline": "Var kan jag tanka?",
+  "lead": "Bensinstationer i Rumänien från OpenStreetMap, med LPG-filter där det är angivet.",
+  "cards": [
+   [
+    "🔵",
+    "Gasol (LPG)",
+    "Filtret visar bara stationer som någon märkt med LPG; det kan finnas fler."
+   ],
+   [
+    "🛞",
+    "Luft och toalett",
+    "Filter för däckluft och toaletter, där det är angivet."
+   ]
+  ],
+  "faq": [
+   [
+    "Visas priser?",
+    "Nej. Kolla officiella källor eller stationens prisskylt."
+   ],
+   [
+    "Stämmer öppettiderna?",
+    "Inte nödvändigtvis. De kommer från OpenStreetMap och kan vara inaktuella."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Luft",
+  "wc": "🚻 Toalett"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "tagline": "degvielas uzpildes stacijas un autogāze",
+ "singular": "Uzpildes stacija",
+ "fields": {
+  "brand": "Zīmols",
+  "operator": "Apsaimniekotājs",
+  "fuel:lpg": "Autogāze",
+  "fuel:diesel": "Dīzeļdegviela",
+  "fuel:octane_95": "Benzīns 95",
+  "compressed_air": "Gaiss riepām",
+  "toilets": "Tualete",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis"
+ },
+ "reports": {
+  "ok": "✅ Atvērta un darbojas",
+  "closed": "⛔ Tagad slēgta",
+  "gone": "❓ Pazudis"
+ },
+ "landing": {
+  "headline": "Kur uzpildīt?",
+  "lead": "Uzpildes stacijas Rumānijā no OpenStreetMap ar autogāzes filtru, ja atzīmēts.",
+  "cards": [
+   [
+    "🔵",
+    "Autogāze",
+    "Filtrs rāda tikai stacijas, kurām kāds atzīmējis autogāzi; to var būt vairāk."
+   ],
+   [
+    "🛞",
+    "Gaiss un tualete",
+    "Filtri riepu gaisam un tualetēm, ja atzīmēts."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai rāda cenas?",
+    "Nē. Skaties oficiālos avotus vai stacijas cenu stendu."
+   ],
+   [
+    "Vai darba laiks ir uzticams?",
+    "Ne obligāti. Tie ņemti no OpenStreetMap un var būt novecojuši."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota"
+ },
+ "filters": {
+  "lpg": "🔵 Autogāze",
+  "air": "🛞 Gaiss",
+  "wc": "🚻 Tualete"
+ }
+}
