@@ -7,7 +7,7 @@
   "color": "#bf360c",
   "data": "https://chiuta.ro/vatra-date/pompa/",
   "tag": "vatra-pompa",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "fields": {
     "brand": "Marcă",
     "operator": "Operator",

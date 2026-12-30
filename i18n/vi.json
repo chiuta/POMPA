@@ -1,0 +1,56 @@
+{
+ "tagline": "trạm xăng và LPG",
+ "singular": "Trạm xăng",
+ "fields": {
+  "brand": "Thương hiệu",
+  "operator": "Đơn vị vận hành",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Dầu diesel",
+  "fuel:octane_95": "Xăng 95",
+  "compressed_air": "Bơm lốp",
+  "toilets": "Nhà vệ sinh",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại"
+ },
+ "reports": {
+  "ok": "✅ Mở cửa và hoạt động",
+  "closed": "⛔ Đang đóng",
+  "gone": "❓ Biến mất"
+ },
+ "landing": {
+  "headline": "Đổ xăng ở đâu?",
+  "lead": "Trạm xăng ở Romania từ OpenStreetMap, có bộ lọc LPG nơi được gắn thẻ.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Bộ lọc chỉ hiện trạm được gắn thẻ LPG; có thể còn nhiều hơn."
+   ],
+   [
+    "🛞",
+    "Bơm lốp và nhà vệ sinh",
+    "Bộ lọc bơm lốp và nhà vệ sinh, nơi được gắn thẻ."
+   ]
+  ],
+  "faq": [
+   [
+    "Có hiện giá không?",
+    "Không. Xem nguồn chính thức hoặc bảng giá tại trạm."
+   ],
+   [
+    "Giờ mở cửa có tin được không?",
+    "Chưa chắc. Lấy từ OpenStreetMap nên có thể lỗi thời."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Bơm lốp",
+  "wc": "🚻 Nhà vệ sinh"
+ }
+}
