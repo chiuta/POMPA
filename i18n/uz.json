@@ -1,0 +1,56 @@
+{
+ "tagline": "yoqilgʻi quyish shoxobchalari va suyultirilgan gaz",
+ "singular": "Yoqilgʻi quyish shoxobchasi",
+ "fields": {
+  "brand": "Brend",
+  "operator": "Operator",
+  "fuel:lpg": "Suyultirilgan gaz (LPG)",
+  "fuel:diesel": "Dizel",
+  "fuel:octane_95": "95-benzin",
+  "compressed_air": "Shina uchun havo",
+  "toilets": "Hojatxona",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Ochiq va ishlayapti",
+  "closed": "⛔ Hozir yopiq",
+  "gone": "❓ Yoʻq boʻlgan"
+ },
+ "landing": {
+  "headline": "Qayerda yoqilgʻi quysam boʻladi?",
+  "lead": "OpenStreetMapʼdan olingan Ruminiyadagi yoqilgʻi quyish shoxobchalari, belgilangan joylarda LPG filtri bilan.",
+  "cards": [
+   [
+    "🔵",
+    "Suyultirilgan gaz (LPG)",
+    "Filtr faqat kimdir LPG deb belgilagan shoxobchalarni koʻrsatadi; ular koʻproq boʻlishi mumkin."
+   ],
+   [
+    "🛞",
+    "Havo va hojatxona",
+    "Belgilangan joylarda shina havosi va hojatxona filtrlari."
+   ]
+  ],
+  "faq": [
+   [
+    "Narxlar koʻrsatiladimi?",
+    "Yoʻq. Rasmiy manbalarni yoki shoxobchaning narx taxtasini tekshiring."
+   ],
+   [
+    "Ish vaqti ishonchlimi?",
+    "Shart emas. Maʼlumotlar OpenStreetMapʼdan olinadi va eskirgan boʻlishi mumkin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Havo",
+  "wc": "🚻 Hojatxona"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "tagline": "gorsafoedd petrol ac LPG",
+ "singular": "Gorsaf betrol",
+ "fields": {
+  "brand": "Brand",
+  "operator": "Gweithredwr",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Petrol 95",
+  "compressed_air": "Aer i deiars",
+  "toilets": "Toiled",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn"
+ },
+ "reports": {
+  "ok": "✅ Ar agor ac yn gweithio",
+  "closed": "⛔ Ar gau nawr",
+  "gone": "❓ Wedi mynd"
+ },
+ "landing": {
+  "headline": "Ble alla i gael tanwydd?",
+  "lead": "Gorsafoedd petrol yn Rwmania o OpenStreetMap, gyda hidlydd LPG lle maent wedi'u tagio.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Mae'r hidlydd yn dangos dim ond gorsafoedd y mae rhywun wedi'u tagio ag LPG; efallai fod mwy."
+   ],
+   [
+    "🛞",
+    "Aer a thoiled",
+    "Hidlyddion ar gyfer aer i deiars a thoiledau, lle maent wedi'u tagio."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy'n dangos prisiau?",
+    "Nac ydy. Edrychwch ar ffynonellau swyddogol neu fwrdd prisiau'r orsaf."
+   ],
+   [
+    "Ydy'r oriau'n ddibynadwy?",
+    "Ddim o reidrwydd. Daw'r rhain o OpenStreetMap a gallant fod wedi dyddio."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Aer",
+  "wc": "🚻 Toiled"
+ }
+}

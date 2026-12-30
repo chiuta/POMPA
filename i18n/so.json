@@ -1,0 +1,56 @@
+{
+ "tagline": "kaalmaha shidaalka iyo LPG",
+ "singular": "Kaalinta shidaalka",
+ "fields": {
+  "brand": "Summadda",
+  "operator": "Hawlwadeenka",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Naafto",
+  "fuel:octane_95": "Baatrool 95",
+  "compressed_air": "Hawada taayirka",
+  "toilets": "Musqul",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Wuu furan yahay oo shaqeynayaa",
+  "closed": "⛔ Hadda wuu xiran yahay",
+  "gone": "❓ Ma joogo"
+ },
+ "landing": {
+  "headline": "Xaggee shidaal ka buuxsan karaa?",
+  "lead": "Kaalmaha shidaalka ee Romania oo laga soo qaatay OpenStreetMap, leh shaandho LPG meesha lagu calaamadiyay.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Shaandhadu waxay muujisaa kaliya kaalmaha qof ku calaamadiyay LPG; wax kale oo badan ayaa jiri kara."
+   ],
+   [
+    "🛞",
+    "Hawo iyo musqul",
+    "Shaandhooyin hawada taayirka iyo musqulaha, meesha lagu calaamadiyay."
+   ]
+  ],
+  "faq": [
+   [
+    "Qiimaha ma muujisaa?",
+    "Maya. Eeg ilaha rasmiga ah ama looxa qiimaha kaalinta."
+   ],
+   [
+    "Saacadaha ma lagu kalsoonaan karaa?",
+    "Daruuri maaha. Waxay ka yimaadaan OpenStreetMap waxaana laga yaabaa inay duugoobeen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Hawo",
+  "wc": "🚻 Musqul"
+ }
+}

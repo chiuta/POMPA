@@ -1,0 +1,56 @@
+{
+ "tagline": "yanacaqdoldurma məntəqələri və LPG",
+ "singular": "Yanacaqdoldurma məntəqəsi",
+ "fields": {
+  "brand": "Brend",
+  "operator": "Operator",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Dizel",
+  "fuel:octane_95": "95 benzin",
+  "compressed_air": "Təkər havası",
+  "toilets": "Tualet",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Açıqdır və işləyir",
+  "closed": "⛔ İndi bağlıdır",
+  "gone": "❓ Yoxdur"
+ },
+ "landing": {
+  "headline": "Harada yanacaq doldura bilərəm?",
+  "lead": "OpenStreetMap-dən Rumıniyadakı yanacaqdoldurma məntəqələri, qeyd edildiyi yerlərdə LPG filtri ilə.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Filtr yalnız kiminsə LPG ilə qeyd etdiyi məntəqələri göstərir; daha çox ola bilər."
+   ],
+   [
+    "🛞",
+    "Hava və tualet",
+    "Təkər havası və tualet üçün filtrlər, qeyd edildiyi yerlərdə."
+   ]
+  ],
+  "faq": [
+   [
+    "Qiymətləri göstərirmi?",
+    "Xeyr. Rəsmi mənbələrə və ya məntəqənin qiymət lövhəsinə baxın."
+   ],
+   [
+    "İş saatları etibarlıdırmı?",
+    "Mütləq deyil. Onlar OpenStreetMap-dən götürülür və köhnəlmiş ola bilər."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Hava",
+  "wc": "🚻 Tualet"
+ }
+}

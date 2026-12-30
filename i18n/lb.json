@@ -1,0 +1,56 @@
+{
+ "tagline": "Tankstellen an LPG",
+ "singular": "Tankstell",
+ "fields": {
+  "brand": "Mark",
+  "operator": "Bedreiwer",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Benzin 95",
+  "compressed_air": "Loft fir d'Pneuen",
+  "toilets": "Toilette",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Op a funktionéiert",
+  "closed": "⛔ Elo zou",
+  "gone": "❓ Fort"
+ },
+ "landing": {
+  "headline": "Wou kann ech tanken?",
+  "lead": "Tankstellen a Rumänien aus OpenStreetMap, mat engem LPG-Filter, wou agedroen.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "De Filter weist nëmmen Tankstellen, déi iergendeen mat LPG markéiert huet; et kann der méi ginn."
+   ],
+   [
+    "🛞",
+    "Loft an Toilette",
+    "Filtere fir Pneuloft an Toiletten, wou agedroen."
+   ]
+  ],
+  "faq": [
+   [
+    "Weist se d'Präisser?",
+    "Nee. Kuckt an offizielle Quellen oder op der Präistafel vun der Tankstell."
+   ],
+   [
+    "Sinn d'Ëffnungszäiten zouverlässeg?",
+    "Net onbedéngt. Si kommen aus OpenStreetMap a kënnen iwwerholl sinn."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Loft",
+  "wc": "🚻 Toilette"
+ }
+}

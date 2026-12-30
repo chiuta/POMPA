@@ -1,0 +1,56 @@
+{
+ "tagline": "bensínstöðvar og LPG-gas",
+ "singular": "Bensínstöð",
+ "fields": {
+  "brand": "Vörumerki",
+  "operator": "Rekstraraðili",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Dísel",
+  "fuel:octane_95": "Bensín 95",
+  "compressed_air": "Loft í dekk",
+  "toilets": "Salerni",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími"
+ },
+ "reports": {
+  "ok": "✅ Opið og virkar",
+  "closed": "⛔ Lokað núna",
+  "gone": "❓ Horfið"
+ },
+ "landing": {
+  "headline": "Hvar get ég tekið eldsneyti?",
+  "lead": "Bensínstöðvar í Rúmeníu úr OpenStreetMap, með LPG-síu þar sem það er merkt.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Sían sýnir aðeins stöðvar sem einhver hefur merkt með LPG; þær geta verið fleiri."
+   ],
+   [
+    "🛞",
+    "Loft og salerni",
+    "Síur fyrir loft í dekk og salerni, þar sem það er merkt."
+   ]
+  ],
+  "faq": [
+   [
+    "Sýnir það verð?",
+    "Nei. Skoðaðu opinberar heimildir eða verðskiltið á stöðinni."
+   ],
+   [
+    "Er opnunartíminn áreiðanlegur?",
+    "Ekki endilega. Upplýsingarnar koma úr OpenStreetMap og geta verið úreltar."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Loft",
+  "wc": "🚻 Salerni"
+ }
+}

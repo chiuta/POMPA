@@ -1,0 +1,56 @@
+{
+ "tagline": "benzinske pumpe i autoplin",
+ "singular": "Benzinska pumpa",
+ "fields": {
+  "brand": "Brend",
+  "operator": "Operator",
+  "fuel:lpg": "Autoplin (LPG)",
+  "fuel:diesel": "Dizel",
+  "fuel:octane_95": "Benzin 95",
+  "compressed_air": "Zrak za gume",
+  "toilets": "Toalet",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Otvoreno i radi",
+  "closed": "⛔ Trenutno zatvoreno",
+  "gone": "❓ Nema više"
+ },
+ "landing": {
+  "headline": "Gdje mogu natočiti gorivo?",
+  "lead": "Benzinske pumpe u Rumuniji iz OpenStreetMap, s filterom za autoplin gdje je označen.",
+  "cards": [
+   [
+    "🔵",
+    "Autoplin (LPG)",
+    "Filter prikazuje samo pumpe koje je neko označio da imaju autoplin; možda ih ima više."
+   ],
+   [
+    "🛞",
+    "Zrak i toalet",
+    "Filteri za zrak za gume i toalete, gdje je označeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li prikazuje cijene?",
+    "Ne. Provjerite službene izvore ili tablu s cijenama na pumpi."
+   ],
+   [
+    "Da li je radno vrijeme pouzdano?",
+    "Ne nužno. Dolazi iz OpenStreetMap i može biti zastarjelo."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno"
+ },
+ "filters": {
+  "lpg": "🔵 Autoplin",
+  "air": "🛞 Zrak",
+  "wc": "🚻 Toalet"
+ }
+}

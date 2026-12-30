@@ -1,0 +1,56 @@
+{
+ "tagline": "gasolineiras e GLP",
+ "singular": "Gasolineira",
+ "fields": {
+  "brand": "Marca",
+  "operator": "Operador",
+  "fuel:lpg": "GLP",
+  "fuel:diesel": "Gasóleo",
+  "fuel:octane_95": "Gasolina 95",
+  "compressed_air": "Aire para pneumáticos",
+  "toilets": "Aseo",
+  "opening_hours": "Horario",
+  "phone": "Teléfono"
+ },
+ "reports": {
+  "ok": "✅ Aberta e funciona",
+  "closed": "⛔ Pechada agora",
+  "gone": "❓ Desaparecida"
+ },
+ "landing": {
+  "headline": "Onde podo repostar?",
+  "lead": "Gasolineiras de Romanía segundo OpenStreetMap, cun filtro de GLP onde estea etiquetado.",
+  "cards": [
+   [
+    "🔵",
+    "GLP",
+    "O filtro só amosa as gasolineiras que alguén etiquetou con GLP; pode haber máis."
+   ],
+   [
+    "🛞",
+    "Aire e aseo",
+    "Filtros para aire para pneumáticos e aseos, onde estean etiquetados."
+   ]
+  ],
+  "faq": [
+   [
+    "Amosa os prezos?",
+    "Non. Consulta fontes oficiais ou o panel de prezos da gasolineira."
+   ],
+   [
+    "Son fiables os horarios?",
+    "Non necesariamente. Veñen de OpenStreetMap e poden estar desactualizados."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado"
+ },
+ "filters": {
+  "lpg": "🔵 GLP",
+  "air": "🛞 Aire",
+  "wc": "🚻 Aseo"
+ }
+}

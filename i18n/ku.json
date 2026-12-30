@@ -1,0 +1,56 @@
+{
+ "tagline": "stasyonên sotemeniyê û LPG",
+ "singular": "Stasyona sotemeniyê",
+ "fields": {
+  "brand": "Marka",
+  "operator": "Operator",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Dîzel",
+  "fuel:octane_95": "Benzîn 95",
+  "compressed_air": "Hewa ji bo tekeran",
+  "toilets": "Destşo",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Vekirî ye û dixebite",
+  "closed": "⛔ Niha girtî",
+  "gone": "❓ Wenda bûye"
+ },
+ "landing": {
+  "headline": "Ez li ku dikarim sotemeniyê dagirim?",
+  "lead": "Stasyonên sotemeniyê yên li Romanyayê ji OpenStreetMap, bi parzûna LPG li cihên nîşankirî.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Parzûn tenê stasyonên ku kesekî bi LPG nîşan kiriye nîşan dide; dibe ku zêdetir hebin."
+   ],
+   [
+    "🛞",
+    "Hewa û destşo",
+    "Parzûnên ji bo hewaya tekeran û destşoyan, li cihên nîşankirî."
+   ]
+  ],
+  "faq": [
+   [
+    "Bihayan nîşan dide?",
+    "Na. Li çavkaniyên fermî an tabloya bihayan a stasyonê binêre."
+   ],
+   [
+    "Demjimêr pêbawer in?",
+    "Ne bi mecbûrî. Ew ji OpenStreetMap tên û dibe ku kevn bin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Hewa",
+  "wc": "🚻 Destşo"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "tagline": "gidajen mai da LPG",
+ "singular": "Gidan mai",
+ "fields": {
+  "brand": "Alamar kamfani",
+  "operator": "Mai gudanarwa",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Dizal",
+  "fuel:octane_95": "Fetur 95",
+  "compressed_air": "Iskar taya",
+  "toilets": "Ban ɗaki",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya"
+ },
+ "reports": {
+  "ok": "✅ A buɗe kuma yana aiki",
+  "closed": "⛔ A rufe yake yanzu",
+  "gone": "❓ Ya ɓace"
+ },
+ "landing": {
+  "headline": "A ina zan sha mai?",
+  "lead": "Gidajen mai a Romania daga OpenStreetMap, tare da matatar LPG inda aka yi alama.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Matatar tana nuna gidajen mai da wani ya yi wa alamar LPG kawai; ana iya samun ƙari."
+   ],
+   [
+    "🛞",
+    "Iska da ban ɗaki",
+    "Matata na iskar taya da ban ɗakuna, inda aka yi alama."
+   ]
+  ],
+  "faq": [
+   [
+    "Yana nuna farashi?",
+    "A'a. Duba majiyoyin hukuma ko allon farashi na gidan mai."
+   ],
+   [
+    "Ana iya dogaro da lokutan aikin?",
+    "Ba lallai ba. Daga OpenStreetMap suke kuma suna iya zama tsofaffi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Iska",
+  "wc": "🚻 Ban ɗaki"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "tagline": "àwọn ibùdó epo àti LPG",
+ "singular": "Ibùdó epo",
+ "fields": {
+  "brand": "Àmì ilé-iṣẹ́",
+  "operator": "Olùṣàkóso",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Dísù",
+  "fuel:octane_95": "Epo bẹntiróòlù 95",
+  "compressed_air": "Afẹ́fẹ́ táyà",
+  "toilets": "Ilé ìgbọ̀nsẹ̀",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù"
+ },
+ "reports": {
+  "ok": "✅ Ó ṣí ó sì ń ṣiṣẹ́",
+  "closed": "⛔ Ó ti pa báyìí",
+  "gone": "❓ Kò sí mọ́"
+ },
+ "landing": {
+  "headline": "Níbo ni mo ti lè ra epo?",
+  "lead": "Àwọn ibùdó epo ní Romania láti OpenStreetMap, pẹ̀lú asẹ́ LPG níbi tí a sàmì sí i.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Asẹ́ náà ń fi àwọn ibùdó tí ẹnìkan sàmì sí pé wọ́n ní LPG hàn nìkan; wọ́n lè pọ̀ jù bẹ́ẹ̀ lọ."
+   ],
+   [
+    "🛞",
+    "Afẹ́fẹ́ àti ilé ìgbọ̀nsẹ̀",
+    "Àwọn asẹ́ fún afẹ́fẹ́ táyà àti ilé ìgbọ̀nsẹ̀, níbi tí a sàmì sí wọn."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé ó ń fi iye owó hàn?",
+    "Rárá. Ṣàyẹ̀wò àwọn orísun ìjọba tàbí pátákó iye owó ibùdó náà."
+   ],
+   [
+    "Ṣé àwọn wákàtí náà ṣeé gbẹ́kẹ̀lé?",
+    "Kì í ṣe dandan. Wọ́n wá láti OpenStreetMap wọ́n sì lè ti pẹ́."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Afẹ́fẹ́",
+  "wc": "🚻 Ilé ìgbọ̀nsẹ̀"
+ }
+}

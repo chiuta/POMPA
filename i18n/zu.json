@@ -1,0 +1,56 @@
+{
+ "tagline": "iziteshi zikaphethiloli ne-LPG",
+ "singular": "Isiteshi sikaphethiloli",
+ "fields": {
+  "brand": "Umkhiqizo",
+  "operator": "Umsebenzisi ophethe",
+  "fuel:lpg": "I-LPG",
+  "fuel:diesel": "Udizili",
+  "fuel:octane_95": "Uphethiloli 95",
+  "compressed_air": "Umoya wamasondo",
+  "toilets": "Indlu yangasese",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo"
+ },
+ "reports": {
+  "ok": "✅ Kuvuliwe futhi kuyasebenza",
+  "closed": "⛔ Kuvaliwe manje",
+  "gone": "❓ Akusekho"
+ },
+ "landing": {
+  "headline": "Ngingawuthelaphi uphethiloli?",
+  "lead": "Iziteshi zikaphethiloli eRomania ezivela ku-OpenStreetMap, nesihlungi se-LPG lapho kumakiwe khona.",
+  "cards": [
+   [
+    "🔵",
+    "I-LPG",
+    "Isihlungi sibonisa kuphela iziteshi othile azimake nge-LPG; kungase kube khona eziningi."
+   ],
+   [
+    "🛞",
+    "Umoya nendlu yangasese",
+    "Izihlungi zomoya wamasondo nezindlu zangasese, lapho kumakiwe khona."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe ibonisa amanani?",
+    "Cha. Hlola imithombo esemthethweni noma ibhodi lamanani lesiteshi."
+   ],
+   [
+    "Ingabe amahora athembekile?",
+    "Akunjalo ngempela. Avela ku-OpenStreetMap futhi kungenzeka aphelelwe yisikhathi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe"
+ },
+ "filters": {
+  "lpg": "🔵 I-LPG",
+  "air": "🛞 Umoya",
+  "wc": "🚻 Indlu yangasese"
+ }
+}

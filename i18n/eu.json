@@ -1,0 +1,56 @@
+{
+ "tagline": "gasolindegiak eta LPG",
+ "singular": "Gasolindegia",
+ "fields": {
+  "brand": "Marka",
+  "operator": "Operadorea",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Gasolioa",
+  "fuel:octane_95": "95 gasolina",
+  "compressed_air": "Pneumatikoetarako airea",
+  "toilets": "Komuna",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa"
+ },
+ "reports": {
+  "ok": "✅ Irekita eta badabil",
+  "closed": "⛔ Orain itxita",
+  "gone": "❓ Desagertuta"
+ },
+ "landing": {
+  "headline": "Non bete dezaket depositua?",
+  "lead": "Errumaniako gasolindegiak OpenStreetMap-etik, LPG iragazkiarekin etiketatuta dagoenean.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Iragazkiak norbaitek LPG etiketa jarri dien gasolindegiak bakarrik erakusten ditu; gehiago egon daitezke."
+   ],
+   [
+    "🛞",
+    "Airea eta komuna",
+    "Pneumatikoetarako airearen eta komunen iragazkiak, etiketatuta dagoenean."
+   ]
+  ],
+  "faq": [
+   [
+    "Prezioak erakusten ditu?",
+    "Ez. Begiratu iturri ofizialetan edo gasolindegiko prezio-panelean."
+   ],
+   [
+    "Fidagarriak dira ordutegiak?",
+    "Ez nahitaez. OpenStreetMap-etik datoz eta zaharkituta egon daitezke."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Airea",
+  "wc": "🚻 Komuna"
+ }
+}
