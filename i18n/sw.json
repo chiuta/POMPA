@@ -1,0 +1,56 @@
+{
+ "tagline": "vituo vya mafuta na gesi ya LPG",
+ "singular": "Kituo cha mafuta",
+ "fields": {
+  "brand": "Chapa",
+  "operator": "Mwendeshaji",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Dizeli",
+  "fuel:octane_95": "Petroli 95",
+  "compressed_air": "Upepo wa tairi",
+  "toilets": "Choo",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu"
+ },
+ "reports": {
+  "ok": "✅ Wazi na kinafanya kazi",
+  "closed": "⛔ Kimefungwa sasa",
+  "gone": "❓ Imetoweka"
+ },
+ "landing": {
+  "headline": "Ninaweza kuongeza mafuta wapi?",
+  "lead": "Vituo vya mafuta nchini Romania kutoka OpenStreetMap, na kichujio cha LPG pale imewekwa.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Kichujio kinaonyesha tu vituo vilivyowekwa alama ya LPG; huenda vipo zaidi."
+   ],
+   [
+    "🛞",
+    "Upepo na choo",
+    "Vichujio vya upepo wa tairi na vyoo, pale vimewekwa."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, inaonyesha bei?",
+    "Hapana. Angalia vyanzo rasmi au bango la bei la kituo."
+   ],
+   [
+    "Je, saa hizo zinaaminika?",
+    "Si lazima. Zinatoka OpenStreetMap na huenda zimepitwa na wakati."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Upepo",
+  "wc": "🚻 Choo"
+ }
+}
