@@ -1,0 +1,56 @@
+{
+ "tagline": "SPBU dan LPG",
+ "singular": "SPBU",
+ "fields": {
+  "brand": "Merek",
+  "operator": "Operator",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Solar",
+  "fuel:octane_95": "Bensin 95",
+  "compressed_air": "Angin ban",
+  "toilets": "Toilet",
+  "opening_hours": "Jam buka",
+  "phone": "Telepon"
+ },
+ "reports": {
+  "ok": "✅ Buka dan berfungsi",
+  "closed": "⛔ Tutup sekarang",
+  "gone": "❓ Hilang"
+ },
+ "landing": {
+  "headline": "Di mana saya bisa isi bahan bakar?",
+  "lead": "SPBU di Rumania dari OpenStreetMap, dengan filter LPG bila ditandai.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Filter hanya menampilkan SPBU yang ditandai menyediakan LPG; mungkin ada lebih banyak."
+   ],
+   [
+    "🛞",
+    "Angin dan toilet",
+    "Filter angin ban dan toilet, bila ditandai."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah menampilkan harga?",
+    "Tidak. Periksa sumber resmi atau papan harga SPBU."
+   ],
+   [
+    "Apakah jam bukanya bisa dipercaya?",
+    "Belum tentu. Berasal dari OpenStreetMap dan bisa usang."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Angin",
+  "wc": "🚻 Toilet"
+ }
+}
