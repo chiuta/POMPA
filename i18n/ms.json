@@ -1,0 +1,56 @@
+{
+ "tagline": "stesen minyak dan LPG",
+ "singular": "Stesen minyak",
+ "fields": {
+  "brand": "Jenama",
+  "operator": "Pengendali",
+  "fuel:lpg": "LPG",
+  "fuel:diesel": "Diesel",
+  "fuel:octane_95": "Petrol 95",
+  "compressed_air": "Pam tayar",
+  "toilets": "Tandas",
+  "opening_hours": "Waktu operasi",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Buka dan berfungsi",
+  "closed": "⛔ Tutup sekarang",
+  "gone": "❓ Hilang"
+ },
+ "landing": {
+  "headline": "Di mana saya boleh isi minyak?",
+  "lead": "Stesen minyak di Romania daripada OpenStreetMap, dengan penapis LPG jika ditandakan.",
+  "cards": [
+   [
+    "🔵",
+    "LPG",
+    "Penapis hanya menunjukkan stesen bertanda LPG; mungkin ada lagi."
+   ],
+   [
+    "🛞",
+    "Angin dan tandas",
+    "Penapis pam tayar dan tandas, jika ditandakan."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah harga dipaparkan?",
+    "Tidak. Lihat sumber rasmi atau papan harga di stesen."
+   ],
+   [
+    "Bolehkah waktu operasi dipercayai?",
+    "Tidak semestinya. Ia daripada OpenStreetMap dan mungkin lapuk."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad"
+ },
+ "filters": {
+  "lpg": "🔵 LPG",
+  "air": "🛞 Angin",
+  "wc": "🚻 Tandas"
+ }
+}
